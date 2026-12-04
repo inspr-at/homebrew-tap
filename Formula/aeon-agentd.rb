@@ -3,17 +3,17 @@
 # Installs the signed, notarized darwin release bytes. No source build and no re-sign.
 class AeonAgentd < Formula
   desc "PAIMOS AEON local harness supervisor"
-  homepage "https://github.com/inspr-at/paimos"
+  homepage "https://github.com/inspr-at/paimos-releases"
   version "261202170510.0.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/inspr-at/paimos/releases/download/v261202170510.0.0/paimos-agentd-darwin-arm64"
+      url "https://github.com/inspr-at/paimos-releases/releases/download/v261202170510.0.0/paimos-agentd-darwin-arm64"
       sha256 "5c1d7e2e54412019c96efa98e595522e9ce079bbe53c82781c3a4365d514b85e"
     end
     on_intel do
-      url "https://github.com/inspr-at/paimos/releases/download/v261202170510.0.0/paimos-agentd-darwin-amd64"
+      url "https://github.com/inspr-at/paimos-releases/releases/download/v261202170510.0.0/paimos-agentd-darwin-amd64"
       sha256 "9b59a00c4a61caa678e8c8a2169a8a3db440543e913993800d149be6fa8cce06"
     end
   end
